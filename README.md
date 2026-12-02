@@ -35,7 +35,7 @@ This commands includes
 Windows PowerShell 5.1
 Copyright (C) Microsoft Corporation. All rights reserved.
 
-PS C:\Users\acer> ipconfig
+1.PS C:\Users\acer> ipconfig
 
 Windows IP Configuration
 
@@ -76,7 +76,7 @@ Ethernet adapter Ethernet:
 
    Media State . . . . . . . . . . . : Media disconnected
    Connection-specific DNS Suffix  . :
-PS C:\Users\acer> ping google.com
+2.PS C:\Users\acer> ping google.com
 
 Pinging google.com [2404:6800:4007:815::200e] with 32 bytes of data:
 Reply from 2404:6800:4007:815::200e: time=8ms
@@ -88,7 +88,7 @@ Ping statistics for 2404:6800:4007:815::200e:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
     Minimum = 8ms, Maximum = 17ms, Average = 13ms
-PS C:\Users\acer> tracert google.com
+3.PS C:\Users\acer> tracert google.com
 
 Tracing route to google.com [2404:6800:4007:815::200e]
 over a maximum of 30 hops:
@@ -101,7 +101,7 @@ over a maximum of 30 hops:
   6    30 ms    20 ms    12 ms  maa05s14-in-x0e.1e100.net [2404:6800:4007:815::200e]
 
 Trace complete.
-PS C:\Users\acer> nslookup wikipedia.org
+4.PS C:\Users\acer> nslookup wikipedia.org
 Server:  UnKnown
 Address:  2403:8600:c090:42:a000::200
 
@@ -110,7 +110,7 @@ Name:    wikipedia.org
 Addresses:  2001:df2:e500:ed1a::1
           103.102.166.224
 
-PS C:\Users\acer> netstat -ano
+5.PS C:\Users\acer> netstat -ano
 
 Active Connections
 
@@ -297,7 +297,7 @@ Active Connections
   UDP    [fe80::b536:ed4a:3574:1556%3]:54183  *:*                                    5236
   UDP    [fe80::f404:92ba:fbf6:2370%5]:1900  *:*                                    5236
   UDP    [fe80::f404:92ba:fbf6:2370%5]:54182  *:*                                    5236
-PS C:\Users\acer> arp -a
+6.PS C:\Users\acer> arp -a
 
 Interface: 169.254.103.87 --- 0x3
   Internet Address      Physical Address      Type
@@ -358,7 +358,7 @@ Interface: 192.168.56.1 --- 0x5
   224.0.0.252           01-00-5e-00-00-fc     static
   230.0.0.1             01-00-5e-00-00-01     static
   239.255.255.250       01-00-5e-7f-ff-fa     static
-PS C:\Users\acer> route print
+7.PS C:\Users\acer> route print
 ===========================================================================
 Interface List
   5...0a 00 27 00 00 05 ......VirtualBox Host-Only Ethernet Adapter
@@ -414,9 +414,9 @@ Active Routes:
 ===========================================================================
 Persistent Routes:
   None
-PS C:\Users\acer> hostname
+8.PS C:\Users\acer> hostname
 TMP215-75-G2
-PS C:\Users\acer> getmac
+9.PS C:\Users\acer> getmac
 
 Physical Address    Transport Name
 =================== ==========================================================
@@ -424,7 +424,7 @@ FC-6D-77-6B-D6-4F   \Device\Tcpip_{05DFA269-CEFB-4295-ADCE-7123750CCF35}
 74-D4-DD-D0-CA-AF   Media disconnected
 0A-00-27-00-00-05   \Device\Tcpip_{0B491C5E-D987-4AF1-9D0F-5B5E4BED021D}
 00-FF-5F-68-5B-0D   Media disconnected
-PS C:\Users\acer> systeminfo
+10.PS C:\Users\acer> systeminfo
 
 Host Name:                     TMP215-75-G2
 OS Name:                       Microsoft Windows 11 Home Single Language
